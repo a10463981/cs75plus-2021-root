@@ -25,5 +25,5 @@ for %%i in (..\tools\apps\*.apk) do (
 
 echo.
 echo 安装结束。新装的 App 要在桌面显示，需要加入桌面白名单：
-echo   https://github.com/a10463981/cs75plus-wt-launcher-21
+echo   https://github.com/a10463981/WT-Launcher-Mod-2021
 pause

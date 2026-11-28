@@ -75,4 +75,4 @@ Write-Host '看到 deCoreApp.apk.bak 和 services.jar 的修改时间变成刚�
 Write-Host '然后让车机软重启一次（脚本最后已经 stop;start），或长按音量减 15 秒重启。' -ForegroundColor Cyan
 Write-Host ''
 Write-Host '接下来可以安装第三方 APK 了；要让新应用出现在桌面，见：' -ForegroundColor Cyan
-Write-Host '  https://github.com/a10463981/cs75plus-wt-launcher-21' -ForegroundColor Cyan
+Write-Host '  https://github.com/a10463981/WT-Launcher-Mod-2021' -ForegroundColor Cyan

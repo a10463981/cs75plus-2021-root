@@ -80,7 +80,7 @@ powershell -ExecutionPolicy Bypass -File scripts\03-替换services.jar.ps1
 ```
 
 三步跑完，车机重启后即可安装第三方 APK（桌面显示见另一个仓库
-[cs75plus-wt-launcher-21](https://github.com/a10463981/cs75plus-wt-launcher-21)）。
+[WT-Launcher-Mod-2021](https://github.com/a10463981/WT-Launcher-Mod-2021)）。
 
 ---
 
